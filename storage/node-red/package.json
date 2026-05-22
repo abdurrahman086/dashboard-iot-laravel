@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "node-red-node-mysql": "^3.0.0"
+  }
+}
